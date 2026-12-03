@@ -1,38 +1,183 @@
+<h1 align="center">Hi 👋, I'm Dhanush Kumar</h1>
 
-<h1 align="center">Hi 👋, I'm Dhanush k</h1>
-<h3 align="center">A passionate Software Developer from India</h3>
-<img align="right" alt="coding" width="1200"  src="https://cdn.dribbble.com/users/1162077/screenshots/3848914/programmer.gif"
+<h3 align="center">
+Software Engineer @ HCLTech | Full Stack Developer | .NET | Angular | Python | AWS
+</h3>
 
-<p align="left"> <img src="https://komarev.com/ghpvc/?username=dhanushchar&label=Profile%20views&color=0e75b6&style=flat" alt="dhanushchar" /> </p>
-
-<p align="left"> <a href="https://github.com/ryo-ma/github-profile-trophy"><img src="https://github-profile-trophy.vercel.app/?username=dhanushchar" alt="dhanushchar" /></a> </p>
-
-<p align="left"> <a href="https://twitter.com/" target="blank"><img src="https://img.shields.io/twitter/follow/?logo=twitter&style=for-the-badge" alt="" /></a> </p>
-
-- 🌱 I’m currently learning **AI integration with LangChain,React.js,Java,Python**
-
-- 👨‍💻 All of my projects are available at [https://github.com/Dhanushchar](https://github.com/Dhanushchar)
-
-- 💬 Ask me about **Java,python**
-
-- 📫 How to reach me **dhanushkumar78290@gmail.com**
-
-- 📄 Know about my experiences [https://www.linkedin.com/in/dhanush-kumar-299187328](https://www.linkedin.com/in/dhanush-kumar-100a5836a)
-
-- ⚡ Fun fact **I once stayed up all night fixing a bug that turned out to be a missing semicolon. I laughed, cried, and then added linting to every project I’ve touched since.**
-
-<h3 align="left">Connect with me:</h3>
-<p align="left">
-<a href="https://linkedin.com/in/https://www.linkedin.com/in/dhanush-kumar-100a5836a" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/linked-in-alt.svg" alt="https://www.linkedin.com/in/dhanush-kumar-299187328" height="30" width="40" /></a>
-<a href="https://www.hackerrank.com/https://www.hackerrank.com/profile/dhanushkumar7822" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/hackerrank.svg" alt="https://www.hackerrank.com/profile/dhanushkumar7822" height="30" width="40" /></a>
+<p align="center">
+Passionate about building scalable web applications, backend services, and AI-powered solutions.
 </p>
 
-<h3 align="left">Languages and Tools:</h3>
-<p align="left"> <a href="https://aws.amazon.com" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/amazonwebservices/amazonwebservices-original-wordmark.svg" alt="aws" width="40" height="40"/> </a> <a href="https://www.cprogramming.com/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/c/c-original.svg" alt="c" width="40" height="40"/> </a> <a href="https://www.w3schools.com/cpp/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/cplusplus/cplusplus-original.svg" alt="cplusplus" width="40" height="40"/> </a> <a href="https://www.w3schools.com/css/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/css3/css3-original-wordmark.svg" alt="css3" width="40" height="40"/> </a> <a href="https://www.djangoproject.com/" target="_blank" rel="noreferrer"> <img src="https://cdn.worldvectorlogo.com/logos/django.svg" alt="django" width="40" height="40"/> </a> <a href="https://expressjs.com" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/express/express-original-wordmark.svg" alt="express" width="40" height="40"/> </a> <a href="https://www.w3.org/html/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/html5/html5-original-wordmark.svg" alt="html5" width="40" height="40"/> </a> <a href="https://www.java.com" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/java/java-original.svg" alt="java" width="40" height="40"/> </a> <a href="https://www.mongodb.com/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mongodb/mongodb-original-wordmark.svg" alt="mongodb" width="40" height="40"/> </a> <a href="https://www.mysql.com/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mysql/mysql-original-wordmark.svg" alt="mysql" width="40" height="40"/> </a> <a href="https://nodejs.org" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/nodejs/nodejs-original-wordmark.svg" alt="nodejs" width="40" height="40"/> </a> <a href="https://www.python.org" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/python/python-original.svg" alt="python" width="40" height="40"/> </a> <a href="https://reactjs.org/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/react/react-original-wordmark.svg" alt="react" width="40" height="40"/> </a> </p>
+<p align="center">
+<img src="https://komarev.com/ghpvc/?username=dhanushchar&label=Profile%20Views&color=0e75b6&style=flat" />
+</p>
 
-<p><img align="left" src="https://github-readme-stats.vercel.app/api/top-langs?username=dhanushchar&show_icons=true&locale=en&layout=compact" alt="dhanushchar" /></p>
+---
 
-<p>&nbsp;<img align="center" src="https://github-readme-stats.vercel.app/api?username=dhanushchar&show_icons=true&locale=en" alt="dhanushchar" /></p>
+# 👨‍💻 About Me
 
-<p><img align="center" src="https://github-readme-streak-stats.herokuapp.com/?user=dhanushchar&" alt="dhanushchar" /></p>
+- 💼 Software Engineer at **HCLTech**
+- 🌱 Currently learning **ASP.NET Core, Angular, AWS Cloud, Microservices and AI Integration**
+- 💻 Interested in **Backend Development, Full Stack Development and Cloud Computing**
+- 🚀 Love solving real-world software problems
+- 📫 Email: **dhanushkumar78290@gmail.com**
+- 🌐 Portfolio: Coming Soon
+- 💬 Ask me about **.NET, Angular, Python, Java, SQL, AWS**
+- ⚡ Fun Fact: *Every bug is a lesson in disguise.*
 
+---
+
+# 🚀 Tech Stack
+
+### Programming Languages
+
+<p>
+
+<img src="https://skillicons.dev/icons?i=python,java,cs,cpp,c,javascript,typescript"/>
+
+</p>
+
+---
+
+### Frontend
+
+<p>
+
+<img src="https://skillicons.dev/icons?i=html,css,bootstrap,tailwind,angular,react"/>
+
+</p>
+
+---
+
+### Backend
+
+<p>
+
+<img src="https://skillicons.dev/icons?i=dotnet,nodejs,express,django"/>
+
+</p>
+
+---
+
+### Database
+
+<p>
+
+<img src="https://skillicons.dev/icons?i=mysql,mongodb"/>
+
+</p>
+
+---
+
+### Cloud & DevOps
+
+<p>
+
+<img src="https://skillicons.dev/icons?i=aws,docker,git,github,postman"/>
+
+</p>
+
+---
+
+# 📌 Featured Projects
+
+### 🎵 Spotify Clone
+
+Angular • TypeScript • API
+
+- Authentication
+- Music Player
+- Playlist Management
+
+---
+
+### 🛒 Full Stack E-Commerce
+
+Angular • ASP.NET Core • SQL Server
+
+- JWT Authentication
+- CRUD Operations
+- Payment Integration
+
+---
+
+### 🤖 AI Chatbot
+
+Python • LangChain • OpenAI
+
+- Chat with PDFs
+- Memory
+- Context-aware AI
+
+---
+
+### 📊 Employee Management System
+
+ASP.NET Core MVC
+
+- Authentication
+- CRUD
+- SQL Server
+- Entity Framework Core
+
+---
+
+# 📈 GitHub Statistics
+
+<p align="center">
+
+<img height="180em" src="https://github-readme-stats.vercel.app/api?username=dhanushchar&show_icons=true&theme=tokyonight"/>
+
+<img height="180em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=dhanushchar&layout=compact&theme=tokyonight"/>
+
+</p>
+
+<p align="center">
+
+<img src="https://github-readme-streak-stats.herokuapp.com/?user=dhanushchar&theme=tokyonight"/>
+
+</p>
+
+---
+
+# 🏆 GitHub Activity Graph
+
+[![Dhanush's github activity graph](https://github-readme-activity-graph.vercel.app/graph?username=dhanushchar&theme=tokyo-night)](https://github.com/dhanushchar)
+
+---
+
+# 🛠️ Tools
+
+<p>
+
+<img src="https://skillicons.dev/icons?i=vscode,visualstudio,git,github,postman"/>
+
+</p>
+
+---
+
+# 🌍 Connect with Me
+
+<p align="left">
+
+<a href="https://www.linkedin.com/in/dhanush-kumar-100a5836a/">
+<img src="https://skillicons.dev/icons?i=linkedin" />
+</a>
+
+<a href="https://www.hackerrank.com/profile/dhanushkumar7822">
+<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/google/google-original.svg" width="45"/>
+</a>
+
+<a href="mailto:dhanushkumar78290@gmail.com">
+<img src="https://skillicons.dev/icons?i=gmail"/>
+</a>
+
+</p>
+
+---
+
+# 💡 Quote
+
+> "Code. Learn. Build. Repeat."
+
+---
